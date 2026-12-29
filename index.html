@@ -1,20 +1,23 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow,noarchive">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none';">
-<title>Sign in</title>
-<style>
-body{min-height:100svh;display:grid;place-items:center;margin:0;background:#f8f8f5;color:#143e3a;font:15px system-ui}
-details{position:relative}
-summary{list-style:none;cursor:pointer;color:white;background:#143e3a;font-size:16px;font-weight:600;border-radius:28px;padding:14px 36px;text-align:center}
-summary::-webkit-details-marker{display:none}
-summary:focus-visible{outline:3px solid #b66637;outline-offset:3px}
-p{position:absolute;text-align:center;left:50%;width:min(300px,88vw);transform:translateX(-50%)}
-</style>
-</head>
-<body><main><details><summary>Sign in</summary><p>Sign-in is not enabled yet.</p></details></main></body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://harbor-trial.harbor-dusk-2740.workers.dev https://harbor-dusk-2740.eu.auth0.com; frame-src https://harbor-dusk-2740.eu.auth0.com; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <title>Sign in</title>
+    <script type="module" crossorigin src="./assets/index-Bc7UY_G7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BPuhTnXZ.css">
+  </head>
+  <body>
+    <main id="gate">
+      <button id="login">Sign in</button>
+      <p role="alert"></p>
+    </main>
+    <div id="root"></div>
+  </body>
 </html>
